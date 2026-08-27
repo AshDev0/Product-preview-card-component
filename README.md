@@ -12,7 +12,6 @@ This is a solution to the [Product preview card component challenge on Frontend 
   - [Built with](#built-with)
   - [What I learned](#what-i-learned)
   - [Continued development](#continued-development)
-  - [Useful resources](#useful-resources)
   - [AI Collaboration](#ai-collaboration)
 - [Author](#author)
 
@@ -46,24 +45,15 @@ Users should be able to:
 
 ### What I learned
 
-<!-- TODO (Ashwani): Write this in your own words before/after you submit — it's meant to be your real reflection, not something generated for you. A few things you actually worked through this project that are worth mentioning:
-- Why `!important` on both sides of a rule fights the cascade, and how source order breaks the tie once both sides are `!important`
-- Why `font-family: 'Fraunces' serif;` (missing comma) silently fails and falls back
-- Why `border-radius` on a parent doesn't clip its children unless you add `overflow: hidden`
-- The difference between padding (space inside a box) and margin (space outside a box), and how mixing them up broke your mobile spacing
--->
+I learned that small bugs can come from simple assumptions. Debugging this project helped me understand how to trace a problem step by step instead of guessing at the fix.
 
 ### Continued development
 
-<!-- TODO (Ashwani): What do you want to get more comfortable with next? (e.g. Grid, more complex responsive layouts, accessibility, JavaScript interactivity) -->
-
-### Useful resources
-
-<!-- TODO (Ashwani): Any MDN pages, articles, or docs that actually helped you while building this? -->
+I want to get better at debugging and writing cleaner, more maintainable code so I can solve problems more independently.
 
 ### AI Collaboration
 
-<!-- TODO (Ashwani): Frontend Mentor asks you to be transparent about this. Briefly note that you used Claude as a mentor/reviewer — it didn't write your HTML/CSS, it asked guiding questions, pointed out bugs (cascade/`!important`, the font-family typo, missing `overflow: hidden`, the padding/margin mix-up, alt text accuracy) and had you find and apply the fixes yourself. -->
+I used Claude as a reviewer and mentor to help me understand problems, think through solutions, and improve my approach — rather than writing the code for me.
 
 ## Author
 

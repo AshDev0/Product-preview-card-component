@@ -126,6 +126,11 @@ main{
     border-radius: 8px;
     font-size: 14px;
     gap: 0.5rem;
+    cursor: pointer;
+}
+
+.add-to-cart:hover,.add-to-cart:active{
+    background: var(--green700);
 }
 
 .attribution{
